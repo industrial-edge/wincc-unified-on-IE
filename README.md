@@ -51,10 +51,10 @@ The following component versions were used for the workflows documented in this 
 
 | Component | Version |
 | --- | --- |
-| SIMATIC WinCC Unified Runtime for Industrial Edge | V21 Upd 2 |
-| Industrial Edge Management (IEM) | V2.4 |
-| Industrial Edge Virtual Device | V1.24 or newer |
-| TIA Portal | V21 Upd 1 or higher |
+| SIMATIC WinCC Unified Runtime for Industrial Edge | V21.1 |
+| Industrial Edge Management (IEM) | V1.15.18 or newer |
+| Industrial Edge Virtual Device | V1.27 or newer |
+| TIA Portal | V21.1 or higher |
 | S7-PLCSIM Advanced | V8.0 |
 
 > **Note:**
