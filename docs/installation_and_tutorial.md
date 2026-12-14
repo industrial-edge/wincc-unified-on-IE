@@ -56,7 +56,7 @@ After creating the project, open the project view.
 
 In the project tree, select **Add new device**.
 
-Add **Unified Edge Device V21.0.1.0** from the device catalog:
+Add **SIMATIC WinCC Unified Edge Device V21.1.0.0** from the device catalog:
 
 ![Add a Unified Edge Device](graphics/device1.png)
 
@@ -172,15 +172,18 @@ Open **SIMATIC WinCC Unified Runtime Manager** on the Industrial Edge Device and
 
 An offline runtime project can also be transferred through the Industrial Edge Management (IEM).
 
-In the IEM, open **My Installed Apps** and select **SIMATIC WinCC Unified Runtime**:
+In the IEM, open **Applications > Device** and select **SIMATIC WinCC Unified Runtime**:
 
 ![Open WinCC Unified Runtime in the IEM](graphics/iem_download.png)
 
-Select **Update configuration**.
+Select **Install on device** if you have not installed the Unified Runtime on your Industrial Edge Device yet.
+If the Unified Runtime is already installed, select **...** for the device where you want to update the configuration and then select **Update application**
 
-In the **autoDownload** configuration, click **+** and add the generated offline runtime project file.
+![Select AppUpdate in IEM](graphics/iem_download2.png)
 
-After the file has been uploaded, click **Update Now** to transfer the configuration to the Industrial Edge Device:
+In the **Auto_Download** configuration, click **Browse** and add the generated offline runtime project file.
+
+After the file has been uploaded, click **Install** or **Update** to transfer the configuration to the Industrial Edge Device:
 
 ![Configure autoDownload in the IEM](graphics/iem_download3.png)
 
